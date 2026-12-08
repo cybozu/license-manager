@@ -16,16 +16,16 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "@cybozu/eslint-config": "26.1.0",
-    "@tsconfig/node-lts": "24.0.1",
-    "@types/node": "26.6.6",
+    "@cybozu/eslint-config": "26.3.0",
+    "@tsconfig/node-lts": "26.0.1",
+    "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
-    "eslint": "10.14.0",
-    "memfs": "4.80.0",
-    "prettier": "3.9.10",
+    "eslint": "10.16.0",
+    "memfs": "4.80.1",
+    "prettier": "3.10.2",
     "tsx": "4.23.15",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "commander": "15.1.0",
@@ -36,7 +36,7 @@
     "npm": ">=9.3.1",
     "pnpm": ">=8.10.0"
   },
-  "packageManager": "pnpm@12.17.0",
+  "packageManager": "pnpm@12.27.0",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
